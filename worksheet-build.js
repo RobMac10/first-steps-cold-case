@@ -49,7 +49,7 @@ function render(m, opts) {
   let n = 0;
   let h = '<!doctype html>\n<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n' +
     '<title>' + esc(m.title) + (teacher ? ' (teacher copy)' : '') + '</title>\n' +
-    '<meta name="robots" content="noindex">\n' +
+    '<meta name="robots" content="noindex, nofollow">\n' +
     '<link rel="stylesheet" href="worksheet.css"></head><body>\n' +
     '<div class="bar noprint"><a href="./">&larr; Back to the app</a>' +
     '<button type="button" id="pr">Print worksheet</button>' +
