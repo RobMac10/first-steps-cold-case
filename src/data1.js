@@ -17,7 +17,7 @@ S: {
  hansard45: ['Hansard, House of Commons, 1 August 1845: Crushing bones in workhouses', 'https://api.parliament.uk/historic-hansard/commons/1845/aug/01/crushing-bones-in-workhouses'],
  hansard46: ['Hansard, House of Commons, 5 March 1846: The Andover Union', 'https://api.parliament.uk/historic-hansard/commons/1846/mar/05/the-andover-union'],
  rba: ['Reserve Bank of Australia: The 1840s depression', 'https://www.rba.gov.au/publications/rdp/2001/2001-07/1840s-depression.html'],
- andro: ['They came by ship in 1840: Andromache (transcription of the Victorian shipping lists and the Sydney Gazette, 4 August 1840)', 'https://www.oocities.org/vic1847/40/and40.html'],
+ andro: ['They came by ship in 1840: Andromache (transcription of the Victorian shipping lists and the Sydney Gazette, 4 August 1840)', 'https://web.archive.org/web/20260517030005/https://oocities.org/vic1847/40/and40.html'],
  bounty: ['Museums of History NSW: Entitlement certificates of persons on bounty ships, 1832–42', 'https://mhnsw.au/articles/nrs-5314-entitlement-certificates/'],
  cooks: ['Dictionary of Sydney: First people of the Cooks River (Paul Irish)', 'https://dictionaryofsydney.org/entry/first_people_of_the_cooks_river'],
  mabo: ['National Museum of Australia, Defining Moments: Mabo decision', 'https://www.nma.gov.au/defining-moments/resources/mabo-decision'],

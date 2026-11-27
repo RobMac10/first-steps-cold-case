@@ -29,7 +29,7 @@ const screens={};
 /* ---------- HOME ---------- */
 screens.home=()=>{
  const nW=[1,2,3,4].filter(unlocked).length,nT=T.topics.filter(t=>topicDone(t.id)).length,nI=T.items.filter(i=>st.items[i.id]&&st.items[i.id].rel).length;
- return '<h1>Case file</h1><p class="lead">A companion to <em>Walking on Ancient Ground</em> by Robin McKean. Read the book. Use this app to look at the evidence.</p>'+
+ return '<h1>Case file</h1><p class="lead">A companion to <em>Walking on Ancient Ground</em>. Read the book. Use this app to look at the evidence.</p>'+
  '<div class="cta"><a class="btn dark" href="'+esc(T.flipbook)+'" target="_blank" rel="noopener noreferrer">Open the book (opens in a new tab)</a></div>'+
  typed(T.caseFile)+
  '<h2>The case</h2>'+P(T.summary)+
@@ -221,7 +221,7 @@ screens.about=()=>
  '<section class="care" aria-labelledby="c1"><h2 id="c1">Cultural care</h2>'+P(T.care)+'<p>'+esc(T.content)+'</p></section>'+
  '<h2>Acknowledgement</h2>'+P(T.ack)+
  '<h2>'+'In the book, in the record, from the story'+'</h2><p>The book is historical fiction. Its front pages say some dialogue and personal thoughts “have been imagined”. '+'This app keeps three things apart: what the book says, what public records say, and what was written for the story. Where this app could not find a record for something in the story, it says so. It does not say the thing did not happen.'+'</p>'+
- '<h2>Text and pictures</h2><p>Quotes from the book are by Robin McKean and are shown here to go with the book. Records are quoted briefly and linked. All pictures are public domain and credited. None is made by artificial intelligence. The app does not reuse the book’s plates, because they are labelled reconstructions.</p><ul>'+T.credits.map(c=>'<li><strong>'+esc(c[0])+'.</strong> '+esc(c[1])+'</li>').join('')+'</ul>'+
+ '<h2>Text and pictures</h2><p>Quotes from the book are by its author and are shown here to go with the book. Records are quoted briefly and linked. All pictures are public domain and credited. None is made by artificial intelligence. The app does not reuse the book’s plates, because they are labelled reconstructions.</p><ul>'+T.credits.map(c=>'<li><strong>'+esc(c[0])+'.</strong> '+esc(c[1])+'</li>').join('')+'</ul>'+
  '<h2>Still being checked</h2>'+answers(panel('check','Open questions for the author',T.openChecks))+
  '<h2>Privacy</h2><p>This app has no accounts, no tracking, no cookies and no adverts. Your answers are saved only in this browser on this device. Nothing is sent anywhere. Printing is how you share your work. Tap “Clear my answers” at the bottom of any page to delete everything.</p>'+
  '<p><a href="../">Open the student version</a></p><p><a href="https://github.com/RobMac10/first-steps-cold-case" target="_blank" rel="noopener noreferrer">Source files on GitHub (opens in a new tab)</a></p>'+'';
@@ -297,6 +297,6 @@ document.addEventListener('input',e=>{
  else if(d.ik=='why'){const s=item(location.hash.split('/')[2]);const had=s.rel&&wsum(s.why)>2;s.why=e.target.value;save();const now=s.rel&&wsum(s.why)>2;if(now&&!had){const pos=e.target.selectionStart;rerender('#why');const t=document.getElementById('why');if(t&&pos!=null){try{t.setSelectionRange(pos,pos)}catch(x){}}}}
 });
 window.addEventListener('beforeprint',buildPrint);
-document.getElementById('foot').innerHTML='<p><strong>Teacher version.</strong> <a href="../">Open the student version</a>.</p>'+'<p><strong>No tracking. Your answers are saved only in this browser. Nothing is sent anywhere.</strong> <button class="btn small" id="clear">Clear my answers</button></p><p>Cultural care: this book and app deal with killing, kidnapping, disease and the removal of children, and use words of the period. <a href="#/about">Read the care note and acknowledgement.</a></p><p>Public-domain pictures, all credited. No AI images. A companion to the book by Robin McKean. <a href="'+esc(T.flipbook)+'" target="_blank" rel="noopener noreferrer">Open the book (opens in a new tab)</a>.</p>';
+document.getElementById('foot').innerHTML='<p><strong>Teacher version.</strong> <a href="../">Open the student version</a>.</p>'+'<p><strong>No tracking. Your answers are saved only in this browser. Nothing is sent anywhere.</strong> <button class="btn small" id="clear">Clear my answers</button></p><p>Cultural care: this book and app deal with killing, kidnapping, disease and the removal of children, and use words of the period. <a href="#/about">Read the care note and acknowledgement.</a></p><p>Public-domain pictures, all credited. No AI images. A companion to the book. <a href="'+esc(T.flipbook)+'" target="_blank" rel="noopener noreferrer">Open the book (opens in a new tab)</a>.</p>';
 route();
 })();

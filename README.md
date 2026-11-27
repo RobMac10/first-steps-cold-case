@@ -1,6 +1,6 @@
 # Cold Case: Walking on Ancient Ground
 
-A free, static companion app for Robin McKean's book *Walking on Ancient Ground*
+A free, static companion app for the book *Walking on Ancient Ground*
 (https://heyzine.com/flip-book/d73a2fe642.html).
 
 Note: the book was first called *First Steps on Ancient Ground*. It is now *Walking on Ancient Ground*. The repository name and web address keep the old name so existing links still work.
@@ -22,7 +22,6 @@ Edit only `src/`, then run `node build.js`. It writes the student files at the s
 - Markers: `{{T:text}}` is teacher-only text. `{{S:text}}` is student-only text. In `app.js`, blocks between `/*T*/` and `/*/T*/` are teacher-only, and `/*S*/` ... `/*/S*/` are student-only. In `index.html`, `<!--T-->` ... `<!--/T-->` is teacher-only.
 - For the student version `build.js` also deletes these data fields: `teacher`, `openChecks`, `findingReveal`, `teacherNotes`, each board topic's `pair`, `reveal` and `check`, each clue item's `bias` and `check`, each witness's `real` and `made` (and the answers to "Not asked"), and each Spot case's `reveal`, `lean`, `open`, `status`.
 - `images/`: credited public-domain images. `build.js` copies them into `teacher/images/`.
-- `archive/`: material removed from the app, kept so nothing is lost. It is not linked from the app. It contains spoilers. See `archive/README.md`.
 
 ## Run locally
 `node build.js && python3 -m http.server` in this folder, then open http://localhost:8000/ and http://localhost:8000/teacher/

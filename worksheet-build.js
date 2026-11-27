@@ -25,7 +25,7 @@ function model(T, mode) {
     mode, title: TITLE, intro: T.classIntro, sureLabel: SURE_LABEL, sections: sec,
     writing: { title: wr.title, time: wr.time, steps: wr.steps, starters: wr.starters,
       fields: wr.fields.map(f => ({ label: f[1], lines: f[2] ? 5 : 2 })) },
-    footer: 'Walking on Ancient Ground by Robin McKean · Companion app: robmac10.github.io/first-steps-cold-case'
+    footer: 'Walking on Ancient Ground · Companion app: robmac10.github.io/first-steps-cold-case'
   };
   if (mode === 'teacher') {
     const reason = k => (T.spot.reasons.find(r => r[0] === k) || [k, k])[1];
@@ -49,7 +49,7 @@ function render(m, opts) {
   let n = 0;
   let h = '<!doctype html>\n<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n' +
     '<title>' + esc(m.title) + (teacher ? ' (teacher copy)' : '') + '</title>\n' +
-    (teacher ? '<meta name="robots" content="noindex">\n' : '') +
+    '<meta name="robots" content="noindex">\n' +
     '<link rel="stylesheet" href="worksheet.css"></head><body>\n' +
     '<div class="bar noprint"><a href="./">&larr; Back to the app</a>' +
     '<button type="button" id="pr">Print worksheet</button>' +
