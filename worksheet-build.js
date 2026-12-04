@@ -1,7 +1,7 @@
 // Builds the printable worksheet (HTML) from the same data as the app. Used by build.js.
 // Also: node worksheet-build.js --json student|teacher  prints the worksheet model as JSON
 // (tools/make-worksheet-files.py uses that to make the PDF and Word files).
-const TITLE = 'Walking on Ancient Ground: Detective Hunt Log Book questions';
+const TITLE = 'First Steps on Ancient Ground: Detective Hunt Log Book questions';
 const SURE_LABEL = 'How sure am I? Circle one: 1 = not sure at all, 5 = very sure';
 // Questions where a student is asked to judge or trust something, so a confidence scale is useful.
 const SURE = [
@@ -25,7 +25,7 @@ function model(T, mode) {
     mode, title: TITLE, intro: T.classIntro, sureLabel: SURE_LABEL, sections: sec,
     writing: { title: wr.title, time: wr.time, steps: wr.steps, starters: wr.starters,
       fields: wr.fields.map(f => ({ label: f[1], lines: f[2] ? 5 : 2 })) },
-    footer: 'Walking on Ancient Ground · Companion app: robmac10.github.io/first-steps-cold-case'
+    footer: 'First Steps on Ancient Ground · Companion app: robmac10.github.io/first-steps-cold-case'
   };
   if (mode === 'teacher') {
     const reason = k => (T.spot.reasons.find(r => r[0] === k) || [k, k])[1];
